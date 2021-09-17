@@ -46,4 +46,4 @@ jobs:
         uses: docker/build-push-action@v2
         with:
           push: true
-          tags: wpscanteam/wpscan:${{ env.DOCKER_TAG }}
+          tags: rchaos/wpscan:${{ env.DOCKER_TAG }}
