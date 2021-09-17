@@ -1,4 +1,4 @@
-# Modifications within the Fork
+# Modifications within the Fork to work with Jenkins Pipeline
 
 Forked from the official repository of wpscan - https://github.com/wpscanteam/wpscan/.
 
